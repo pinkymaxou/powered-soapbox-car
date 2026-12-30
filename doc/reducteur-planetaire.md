@@ -98,8 +98,10 @@ Quantities are for **one** gearbox; the kart needs two.
   motor-plate and flange changes.
 - Not checked: strength of the printed parts beyond the pin loads above, heat, real print fits.
 
-## Rebuilding the model
+## Model
 
-`cad/planetary/` holds the SolidCraft 0.77 scripts. In a blank design, run them in order with
-`run_script`, each one **prefixed with the contents of `00-lib.ts`**. There is no `.sc` file yet:
-SolidCraft could not write one from the agent session, so save it from the app (*Save As*).
+[`cad/reducteur-planetaire.sc`](cad/reducteur-planetaire.sc) is the SolidCraft 0.77 design, with its
+history, joints and motion studies.
+
+`cad/planetary/` holds the scripts that build it. In a blank design, run them in order with
+`run_script`, each one **prefixed with the contents of `00-lib.ts`**.
